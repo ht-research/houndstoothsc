@@ -1317,11 +1317,16 @@ Featued Case study
   margin-top: 50px;
 }
 
+/* The whole panel is the link now, not just the cover image, so the card is an
+   <a>: block-level like the div it replaced, and inheriting the body colour so
+   the tagline, title and description keep their own styling. */
 .featured-case-study-card {
   background: #fff;
   border-radius: 7px;
   overflow: hidden;
   padding: 16px;
+  display: block;
+  color: inherit;
 }
 
 .featured-case-study-card-inner {
@@ -1420,6 +1425,9 @@ Featued Case study
   height: auto;
   object-fit: contain;
   z-index: 1;
+  /* Decorative only. It sits on z-index 1 over the card, so without this it
+     swallows clicks on the part of the panel it covers. */
+  pointer-events: none;
 }
 
 .featured-case-study-vector-img.vector_img_1 {
