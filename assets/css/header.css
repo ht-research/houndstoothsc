@@ -36,7 +36,7 @@
 }
 
 .site_brand svg {
-  height: 35px;
+  height: 28px;
 }
 
 .site_menu_toggle {
@@ -241,7 +241,7 @@ body[data-modal="true"] .site_menu_modal {
   }
 
   .site_brand svg {
-    height: 56px;
+    height: 40px;
   }
 
   .site_menu_toggle {
