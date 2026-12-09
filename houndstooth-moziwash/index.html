@@ -3,7 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="index, follow" />
+    <!-- Retired case study: not listed on the work page and not in the sitemap.
+         The file is kept so it can be restored later, but search engines are told
+         not to index it, and the server redirects the URL to the work page.
+         No rel=canonical here on purpose - pairing canonical with noindex sends
+         search engines contradictory signals about the same URL. -->
+    <meta name="robots" content="noindex, follow" />
     <meta property="og:image" content="../assets/images/thumbnail_web.jpg" />
     <meta name="description" content="" />
 
@@ -1098,12 +1103,10 @@
           <a class="site_brand" href="../" aria-label="go to home">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              width="32"
-              height="56"
-              viewBox="0 0 32 56"
+              viewBox="0 0 22 24"
               fill="none">
               <path
-                d="M0 0.0849609H9.02254V23.673H22.9775V10.6214C27.9588 10.6214 32 13.344 32 18.3254V55.7218H22.9775V32.4391H9.02254V45.1732C4.04123 45.1732 0 42.7192 0 37.7379V0.0849609Z"
+                d="M3.86866 24H0V0H3.86866V10.1731H17.9821V0H21.8149V24H17.9821V13.6478H3.86866V24Z"
                 fill="#000" />
             </svg>
           </a>
